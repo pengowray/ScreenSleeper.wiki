@@ -30,3 +30,6 @@ Note: You can customize the topic and payload to anything you like, just set the
 The actual action taken by ScreenSleeper will depend on what is set for the [`Action`](https://github.com/pengowray/ScreenSleeper/wiki/config#action) in the [[config]]. The default is to sleep the monitor and go to the lock screen.
 
 * Copy MQTT details (topic and payload) to ScreenSleeper's [[config]] file
+
+Hint:
+* You can add another "Then do" to the same Automation to also turn off your lights at the same time.
