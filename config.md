@@ -88,6 +88,12 @@ See also:
   "Username": "screensleeper",
 ```
 
+MQTT username.
+
+See also:
+
+* [[mosquitto login]] — making a separate login for Mosquitto MQTT Broker in Home Assistant
+
 ### Password
 
 ```json
