@@ -32,4 +32,4 @@ The actual action taken by ScreenSleeper will depend on what is set for the [`Ac
 * Copy MQTT details (topic and payload) to ScreenSleeper's [[config]] file
 
 Hint:
-* You can add another "Then do" to the same Automation to also turn off your lights at the same time.
+* You can use "+ Add Action" to add another action to the same Automation, so you can turn off your lights at the same time as your PC screen.
