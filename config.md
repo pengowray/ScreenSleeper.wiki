@@ -36,7 +36,7 @@ MQTT server address.
 
 If the server ends with "example.com", no attempt will be made to autoconnect.
 
-If you have a complete uri to connect to, such as `wss://server.example.com:443/example-mqtt/`, you may have to break it into parts. This example is broken up into `Protocol://Server:Port/SocketPath`
+If you have a complete uri to connect to, such as `wss://server.example.com:443/example-mqtt/`, you may have to break it into parts. This example is broken up into `Protocol`://`Server`:`Port`/`SocketPath`, so the start of the config file becomes:
 
 ```json
 {
