@@ -82,3 +82,77 @@ See also:
  * `Protocol` 
  * `Topic` also looks like a path but is different.
 
+### Username
+
+```json
+  "Username": "screensleeper",
+```
+
+### Password
+
+```json
+  "Password": "yourpassword",
+```
+
+MQTT server password.
+
+For security, as you're storing it in plain text, please do not use a high value password for the MQTT account. 
+
+### AutoConnect
+
+```json
+  "AutoConnect": true,
+```
+
+if `true` — automatically connect when ScreenSleeper starts. Note: Won't attempt to connect if server is "example.com" or ends with ".example.com".
+
+Set to `false` to only connect manually.
+
+### AllowBadSSL
+
+```json
+  "AllowBadSSL": false,
+```
+
+If set to `true` then when using a TLS/SSL protocol, namely `mqtts` or `wss`, accept self-signed or invalid certificates. Useful for your local mqtt server if you haven't worked out a trick to get a certificate for its local-network-pointing domain name.
+
+### Triggers
+
+```json
+  "Triggers": [
+```
+
+Start of the trigger and action list.
+
+### Topic
+
+```json
+      "Topic": "my_pc/sleep/set",
+```
+
+The MQTT topic to watch. Wildcards are not (yet) supported.
+
+### Payload
+
+```json
+      "Payload": "on",
+```
+
+What value the topic must have to trigger the action. RegEx and JQ are not supported.
+
+### Action
+
+```json
+      "Action": "Lock;ScreenOff"
+```
+
+Action to take when topic is seen with payload
+
+* `Lock` — go into the Windows lock screen, requiring the user to authenticate to continue using the PC
+* `ScreenOff` — sleep the monitor(s) until woken again (from the mouse is moving or pressing a key)
+* `ScreenOn` — attempt to wake up the monitor(s) by emulating moving the mouse
+* `Lock;ScreenOff` — lock and sleep the screen.
+
+The actions are case sensitive. More may be added in future.
+
+That's all, that's it.
