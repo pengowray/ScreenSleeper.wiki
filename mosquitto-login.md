@@ -14,4 +14,8 @@ logins:
 ...
 ```
 
-Set your password in `ScreenSleeper/mqttConfig.json` to match.
+Set your password in [[config]] to match.
+
+## See also
+
+* Access control list in Mosquitto
