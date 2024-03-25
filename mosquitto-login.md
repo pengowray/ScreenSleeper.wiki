@@ -18,4 +18,5 @@ Set your password in [[config]] to match.
 
 ## See also
 
+* [Home Assistant Add-on: Mosquitto broker](https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md)
 * Access control list in Mosquitto
