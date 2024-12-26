@@ -161,4 +161,18 @@ Action to take when topic is seen with payload
 
 The actions are case sensitive. More may be added in future.
 
-That's all, that's it.
+## Multiple triggers example
+```json
+  "Triggers": [
+    {
+      "Topic": "my_pc/sleep/set",
+      "Payload": "off"
+      "Action": "ScreenOff",
+    },
+    {
+      "Topic": "my_pc/sleep/set",
+      "Payload": "on"
+      "Action": "ScreenOn",
+    }
+  ]
+```
