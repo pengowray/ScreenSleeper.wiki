@@ -12,6 +12,7 @@ Default configuration file
   "Password": "yourpassword",
   "AutoConnect": true,
   "AllowBadSSL": false,
+  "MQTTRetry": -1,
   "Triggers": [
     {
       "Topic": "my_pc/sleep/set",
@@ -121,6 +122,15 @@ Set to `false` to only connect manually.
 ```
 
 If set to `true` then when using a TLS/SSL protocol, namely `mqtts` or `wss`, accept self-signed or invalid certificates. Useful for your local mqtt server if you haven't worked out a trick to get a certificate for its local-network-pointing domain name.
+
+### MQTTRetry
+
+```json
+  "MQTTRetry": -1,
+```
+Number of retries to attempt. -1 for unlimited. 
+
+If `MQTTRetry` is missing it will default to 5 (which was the default for version 1.0.x).
 
 ### Triggers
 
