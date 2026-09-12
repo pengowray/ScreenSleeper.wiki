@@ -132,6 +132,8 @@ Number of retries to attempt. -1 for unlimited.
 
 If `MQTTRetry` is missing it will default to 5 (which was the default for version 1.0.x).
 
+Retries wait 5s, 10s, 20s, 40s, then 60s.
+
 ### Triggers
 
 ```json
